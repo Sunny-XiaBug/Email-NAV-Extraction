@@ -1,0 +1,17 @@
+.DS_Store
+.streamlit/
+.venv/
+__pycache__/
+*.log
+*.pyc
+*.sqlite
+*.sqlite3
+
+# Private runtime inputs
+config.json
+config.local.json
+data/
+eml_samples/
+
+# Local showcase scratch files
+showcase/tmp/

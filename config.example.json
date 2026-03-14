@@ -1,0 +1,28 @@
+{
+  "email": {
+    "imap_server": "imap.example.com",
+    "imap_port": 993,
+    "username": "your_email@example.com",
+    "password": "your_password",
+    "mailbox": "INBOX"
+  },
+  "db": {
+    "backend": "sqlite",
+    "sqlite_path": "data/fund_etl.sqlite",
+    "mysql": {
+      "host": "127.0.0.1",
+      "port": 3306,
+      "user": "root",
+      "password": "YOUR_MYSQL_PASSWORD",
+      "database": "fund_etl",
+      "charset": "utf8mb4"
+    }
+  },
+  "etl": {
+    "prefer_latest_row": true,
+    "save_raw_eml": true,
+    "raw_eml_dir": "data/raw_eml",
+    "attachments_dir": "data/attachments",
+    "report_dir": "data/reports"
+  }
+}

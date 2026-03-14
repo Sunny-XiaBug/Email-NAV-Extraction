@@ -1,0 +1,227 @@
+{
+  "generated_at": "2026-03-15T06:11:36",
+  "report_source": "data/reports/local_test_20260202_153959.json",
+  "sqlite_source": "data/test.sqlite",
+  "summary": {
+    "email_count": 2000,
+    "success_email_count": 1932,
+    "failure_email_count": 68,
+    "success_rate": 0.966,
+    "parsed_record_count": 16622,
+    "structured_nav_count": 4584,
+    "distinct_products": 679,
+    "date_span": {
+      "email_start": "2026-01-12",
+      "email_end": "2026-01-26",
+      "trading_start": "2018-08-31",
+      "trading_end": "2026-01-23"
+    },
+    "max_attachment_count": 4,
+    "max_record_count": 920
+  },
+  "charts": {
+    "source_distribution": [
+      {
+        "label": "HTML表格",
+        "count": 1742
+      },
+      {
+        "label": "Excel键值对",
+        "count": 103
+      },
+      {
+        "label": "Excel表格",
+        "count": 102
+      },
+      {
+        "label": "HTML键值对",
+        "count": 81
+      },
+      {
+        "label": "Excel扫描",
+        "count": 43
+      },
+      {
+        "label": "PDF文本",
+        "count": 24
+      }
+    ],
+    "channel_distribution": [
+      {
+        "label": "基金净值播报",
+        "count": 587
+      },
+      {
+        "label": "资产公告推送",
+        "count": 554
+      },
+      {
+        "label": "产品净值播报",
+        "count": 363
+      },
+      {
+        "label": "净值表投递",
+        "count": 273
+      },
+      {
+        "label": "正文结构化邮件",
+        "count": 141
+      },
+      {
+        "label": "附件解析邮件",
+        "count": 58
+      },
+      {
+        "label": "估值表投递",
+        "count": 20
+      },
+      {
+        "label": "附件投递邮件",
+        "count": 4
+      }
+    ],
+    "error_distribution": [
+      {
+        "label": "正常",
+        "count": 1932
+      },
+      {
+        "label": "no_records_extracted",
+        "count": 68
+      }
+    ],
+    "attachment_distribution": [
+      {
+        "label": "0",
+        "count": 2
+      },
+      {
+        "label": "1",
+        "count": 1869
+      },
+      {
+        "label": "2",
+        "count": 102
+      },
+      {
+        "label": "3",
+        "count": 21
+      },
+      {
+        "label": "4",
+        "count": 6
+      }
+    ],
+    "daily_email_trend": [
+      {
+        "date": "2026-01-12",
+        "email_count": 256,
+        "success_count": 247,
+        "failure_count": 9,
+        "record_count": 2847
+      },
+      {
+        "date": "2026-01-13",
+        "email_count": 119,
+        "success_count": 113,
+        "failure_count": 6,
+        "record_count": 1634
+      },
+      {
+        "date": "2026-01-14",
+        "email_count": 87,
+        "success_count": 84,
+        "failure_count": 3,
+        "record_count": 1014
+      },
+      {
+        "date": "2026-01-15",
+        "email_count": 86,
+        "success_count": 83,
+        "failure_count": 3,
+        "record_count": 1006
+      },
+      {
+        "date": "2026-01-16",
+        "email_count": 97,
+        "success_count": 93,
+        "failure_count": 4,
+        "record_count": 1033
+      },
+      {
+        "date": "2026-01-17",
+        "email_count": 7,
+        "success_count": 7,
+        "failure_count": 0,
+        "record_count": 922
+      },
+      {
+        "date": "2026-01-18",
+        "email_count": 5,
+        "success_count": 4,
+        "failure_count": 1,
+        "record_count": 12
+      },
+      {
+        "date": "2026-01-19",
+        "email_count": 583,
+        "success_count": 567,
+        "failure_count": 16,
+        "record_count": 1935
+      },
+      {
+        "date": "2026-01-20",
+        "email_count": 115,
+        "success_count": 110,
+        "failure_count": 5,
+        "record_count": 1638
+      },
+      {
+        "date": "2026-01-21",
+        "email_count": 91,
+        "success_count": 88,
+        "failure_count": 3,
+        "record_count": 1023
+      },
+      {
+        "date": "2026-01-22",
+        "email_count": 90,
+        "success_count": 86,
+        "failure_count": 4,
+        "record_count": 1020
+      },
+      {
+        "date": "2026-01-23",
+        "email_count": 91,
+        "success_count": 87,
+        "failure_count": 4,
+        "record_count": 1021
+      },
+      {
+        "date": "2026-01-24",
+        "email_count": 4,
+        "success_count": 3,
+        "failure_count": 1,
+        "record_count": 5
+      },
+      {
+        "date": "2026-01-25",
+        "email_count": 4,
+        "success_count": 4,
+        "failure_count": 0,
+        "record_count": 12
+      },
+      {
+        "date": "2026-01-26",
+        "email_count": 365,
+        "success_count": 356,
+        "failure_count": 9,
+        "record_count": 1500
+      }
+    ]
+  },
+  "recommended_ids": {
+    "detail_email_id": "EML-0078",
+    "anomaly_email_id": "EML-0019"
+  }
+}
